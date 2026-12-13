@@ -1,4 +1,4 @@
-# Hi, I'm Vinamra Bajaj 👋
+# Hi, I'm Vinamra Bajaj 
 
 B.Tech student (AI & ML) at Vivekananda Global University, Jaipur.
 I build AI-powered apps and web platforms using Python and Google GenAI.
