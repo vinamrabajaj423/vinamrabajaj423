@@ -21,7 +21,10 @@ Python, Google GenAI, Agentic AI, RAG, SQL, MySQL, MongoDB, AWS, Linux, Streamli
 - Tech Intern, LinuxWorld Informatics (2025)
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/vinamra-bajaj-b83618327/) | vinamrabajaj16@gmail.com
+- 🌐 [Portfolio](https://candid-caramel-0aef7e.netlify.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vinamra-bajaj-b83618327/)
+- 📸 [Instagram](https://www.instagram.com/vinamra_bajaj_423/)
+- ✉️ vinamrabajaj16@gmail.com
 
 <!--
 **vinamrabajaj423/vinamrabajaj423** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
